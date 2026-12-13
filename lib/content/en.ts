@@ -131,8 +131,8 @@ export const en = {
         specialty: "Personal branding for a doctor",
         blurb:
           "A single-doctor brand built on authority: a portrait-led hero, credentials in plain sight and writing that sounds like the doctor, not the clinic.",
-        status: "in-build" as const,
-        href: null as string | null,
+        status: "live" as const,
+        href: "/demos/dr-alex-morgan/",
         art: { variant: "portrait" as const, surface: "bg-[#ECEAE4]", ink: "#1A1A18", accent: "#8A7B5E" },
       },
     ],

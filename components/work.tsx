@@ -30,7 +30,7 @@ export function Work() {
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex items-center justify-between gap-3">
                     <h3 className="font-display text-[1.25rem] tracking-tight text-ink">{demo.name}</h3>
-                    {demo.status === "in-build" ? (
+                    {(demo.status as string) === "in-build" ? (
                       <span className="shrink-0 rounded-full border border-ink/12 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-ink-muted">
                         {content.work.inBuildLabel}
                       </span>
