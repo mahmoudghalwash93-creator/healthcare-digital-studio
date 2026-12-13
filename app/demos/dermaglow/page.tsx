@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import { DemoLangSwitch } from "@/components/demo-lang-switch";
 
 export const metadata: Metadata = {
   title: "DermaGlow — dermatology & aesthetics concept",
   description:
     "A fictional dermatology and aesthetics clinic website concept by Healthcare Digital Studio: a treatment index, a consultation-led flow and a restrained, editorial design.",
-  alternates: { canonical: "/demos/dermaglow/" },
+  alternates: {
+    canonical: "/demos/dermaglow/",
+    languages: { en: "/demos/dermaglow/", ar: "/demos/dermaglow/ar/" },
+  },
   robots: { index: false, follow: true },
 };
 
@@ -41,14 +45,17 @@ export default function DermaGlowDemo() {
             <a href="#principles" className="hover:text-[#3A2946]">Principles</a>
             <a href="#visit" className="hover:text-[#3A2946]">The visit</a>
           </nav>
-          <a
-            href={BOOK_URL}
-            target="_blank"
-            rel="noreferrer noopener"
-            className="border border-[#3A2946]/25 px-5 py-2 text-[11px] uppercase tracking-[0.16em]"
-          >
-            Book a consultation
-          </a>
+          <div className="flex items-center gap-4 text-[#3A2946]">
+            <DemoLangSwitch enHref="/demos/dermaglow/" arHref="/demos/dermaglow/ar/" current="en" />
+            <a
+              href={BOOK_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="border border-[#3A2946]/25 px-5 py-2 text-[11px] uppercase tracking-[0.16em]"
+            >
+              Book a consultation
+            </a>
+          </div>
         </div>
       </header>
 

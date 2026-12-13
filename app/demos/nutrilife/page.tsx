@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import { DemoLangSwitch } from "@/components/demo-lang-switch";
 
 export const metadata: Metadata = {
   title: "NutriLife — nutrition practice concept",
   description:
     "A fictional nutrition and weight-management website concept by Healthcare Digital Studio: programmes, a sample day of meals and a warm, editorial layout.",
-  alternates: { canonical: "/demos/nutrilife/" },
+  alternates: {
+    canonical: "/demos/nutrilife/",
+    languages: { en: "/demos/nutrilife/", ar: "/demos/nutrilife/ar/" },
+  },
   robots: { index: false, follow: true },
 };
 
@@ -56,14 +60,17 @@ export default function NutriLifeDemo() {
             <a href="#day" className="hover:text-[#432B18]">A sample day</a>
             <a href="#start" className="hover:text-[#432B18]">Start</a>
           </nav>
-          <a
-            href={BOOK_URL}
-            target="_blank"
-            rel="noreferrer noopener"
-            className="rounded-full border border-[#432B18]/25 px-4 py-2 text-[12px]"
-          >
-            Book a call
-          </a>
+          <div className="flex items-center gap-4 text-[#432B18]">
+            <DemoLangSwitch enHref="/demos/nutrilife/" arHref="/demos/nutrilife/ar/" current="en" />
+            <a
+              href={BOOK_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="rounded-full border border-[#432B18]/25 px-4 py-2 text-[12px]"
+            >
+              Book a call
+            </a>
+          </div>
         </div>
       </header>
 

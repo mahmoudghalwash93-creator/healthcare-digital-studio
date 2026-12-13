@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import { DemoLangSwitch } from "@/components/demo-lang-switch";
 
 export const metadata: Metadata = {
   title: "Dr. Alex Morgan — personal brand concept",
   description:
     "A fictional personal branding website concept for a doctor by Healthcare Digital Studio: a portrait-led hero, credentials in plain sight and writing in the doctor's own voice.",
-  alternates: { canonical: "/demos/dr-alex-morgan/" },
+  alternates: {
+    canonical: "/demos/dr-alex-morgan/",
+    languages: { en: "/demos/dr-alex-morgan/", ar: "/demos/dr-alex-morgan/ar/" },
+  },
   robots: { index: false, follow: true },
 };
 
@@ -51,14 +55,17 @@ export default function DrAlexMorganDemo() {
             <a href="#credentials" className="hover:text-[#171614]">Credentials</a>
             <a href="#writing" className="hover:text-[#171614]">Writing</a>
           </nav>
-          <a
-            href={BOOK_URL}
-            target="_blank"
-            rel="noreferrer noopener"
-            className="border-b border-[#171614] pb-0.5 text-[12px]"
-          >
-            Request a consultation
-          </a>
+          <div className="flex items-center gap-4 text-[#171614]">
+            <DemoLangSwitch enHref="/demos/dr-alex-morgan/" arHref="/demos/dr-alex-morgan/ar/" current="en" />
+            <a
+              href={BOOK_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="border-b border-[#171614] pb-0.5 text-[12px]"
+            >
+              Request a consultation
+            </a>
+          </div>
         </div>
       </header>
 
