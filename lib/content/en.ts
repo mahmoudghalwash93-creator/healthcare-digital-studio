@@ -91,8 +91,8 @@ export const en = {
         specialty: "Physiotherapy clinic",
         blurb:
           "Calm, movement-led design for a physiotherapy clinic: treatment pathways, practitioner profiles and a booking flow that starts from the injury, not the menu.",
-        status: "in-build" as const,
-        href: null as string | null,
+        status: "live" as const,
+        href: "/demos/physiocare/",
         art: { variant: "editorial" as const, surface: "bg-[#E9EEE5]", ink: "#20372C", accent: "#4F7A5E" },
       },
       {
@@ -101,8 +101,8 @@ export const en = {
         specialty: "Nutrition & weight management",
         blurb:
           "Warm, editorial layout for a nutrition practice: programmes, the thinking behind the meal plans, and progress described without false promises.",
-        status: "in-build" as const,
-        href: null as string | null,
+        status: "live" as const,
+        href: "/demos/nutrilife/",
         art: { variant: "centered" as const, surface: "bg-[#FBEFDD]", ink: "#553A1E", accent: "#C0703A" },
       },
       {
