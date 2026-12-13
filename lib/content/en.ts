@@ -121,8 +121,8 @@ export const en = {
         specialty: "Dental clinic",
         blurb:
           "Precise and confident: treatment explainers, price transparency and a first-visit path designed to remove anxiety.",
-        status: "in-build" as const,
-        href: null as string | null,
+        status: "live" as const,
+        href: "/demos/dentalcraft/",
         art: { variant: "clinical" as const, surface: "bg-[#E3EDF5]", ink: "#153349", accent: "#2F6E96" },
       },
       {
