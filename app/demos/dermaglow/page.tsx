@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
+const BOOK_URL =
+  "https://joy-clinic-amber.vercel.app/patient?clinic=demo-clinic&doctor=890818be-802a-42ea-a7d1-10de18df9928";
+
 const treatments = [
   { name: "Medical dermatology", detail: "Acne, eczema, rosacea, hair loss", sessions: "Consultation first" },
   { name: "Laser & light", detail: "Pigmentation, redness, hair reduction", sessions: "3–6 sessions" },
@@ -38,7 +41,14 @@ export default function DermaGlowDemo() {
             <a href="#principles" className="hover:text-[#3A2946]">Principles</a>
             <a href="#visit" className="hover:text-[#3A2946]">The visit</a>
           </nav>
-          <a href="#visit" className="border border-[#3A2946]/25 px-5 py-2 text-[11px] uppercase tracking-[0.16em]">Enquire</a>
+          <a
+            href={BOOK_URL}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="border border-[#3A2946]/25 px-5 py-2 text-[11px] uppercase tracking-[0.16em]"
+          >
+            Book a consultation
+          </a>
         </div>
       </header>
 
@@ -121,12 +131,23 @@ export default function DermaGlowDemo() {
                   Forty-five minutes with the dermatologist, a written plan with costs, and a two-week cooling-off
                   period before any course of treatment begins.
                 </p>
+                <p className="mt-4 max-w-md text-[13px] leading-[1.8] text-[#F7F2F7]/50">
+                  The button opens the live booking page of a demonstration clinic. Appointments are taken on the Joy-in clinic system, so the flow is real even though the clinic is a demo.
+                </p>
+                <a
+                  href={BOOK_URL}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="mt-6 inline-flex items-center gap-2 border border-[#F7F2F7]/35 px-6 py-3 text-[11px] uppercase tracking-[0.16em] text-[#F7F2F7]"
+                >
+                  Book a consultation
+                </a>
               </div>
               <div className="border border-[#F7F2F7]/15 p-7">
                 <p className="text-[10px] uppercase tracking-[0.22em] text-[#F7F2F7]/45">Demo concept</p>
                 <p className="mt-3 text-[13px] leading-[1.8] text-[#F7F2F7]/70">
                   This is a design demonstration by Healthcare Digital Studio. No real clinic, doctor, price or result
-                  is represented, and no enquiry is taken here.
+                  is represented. The booking button opens a real demonstration-clinic booking page.
                 </p>
                 <a href="/" className="mt-6 inline-flex border border-[#F7F2F7]/30 px-5 py-2.5 text-[11px] uppercase tracking-[0.16em] text-[#F7F2F7]">
                   Back to the studio
@@ -139,7 +160,7 @@ export default function DermaGlowDemo() {
 
       <footer className="bg-[#3A2946] pb-10 text-[#F7F2F7]/45">
         <div className="mx-auto max-w-5xl px-5 text-[11px]">
-          DermaGlow is a fictional demo concept by Healthcare Digital Studio. No testimonials or before-and-after claims.
+          DermaGlow is a fictional demo concept by Healthcare Digital Studio. No testimonials or before-and-after claims. The booking button opens the real booking page of a demonstration clinic, and appointments are booked on the Joy-in clinic system.
         </div>
       </footer>
     </div>

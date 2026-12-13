@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
+import { DemoLangSwitch } from "@/components/demo-lang-switch";
 
 export const metadata: Metadata = {
   title: "DentalCraft — dental clinic concept",
   description:
     "A fictional dental clinic website concept by Healthcare Digital Studio: treatment explainers, transparent pricing and a first-visit path designed to remove anxiety.",
-  alternates: { canonical: "/demos/dentalcraft/" },
+  alternates: {
+    canonical: "/demos/dentalcraft/",
+    languages: { en: "/demos/dentalcraft/", ar: "/demos/dentalcraft/ar/" },
+  },
   robots: { index: false, follow: true },
 };
+
+const BOOK_URL =
+  "https://joy-clinic-amber.vercel.app/patient?clinic=demo-clinic&doctor=890818be-802a-42ea-a7d1-10de18df9928";
 
 const treatments = [
   { name: "Examination & X-ray", time: "40 min", note: "Full chart, photos and a written plan" },
@@ -40,7 +47,17 @@ export default function DentalCraftDemo() {
             <a href="#first-visit" className="hover:text-[#12293A]">First visit</a>
             <a href="#book" className="hover:text-[#12293A]">Book</a>
           </nav>
-          <a href="#book" className="rounded-md bg-[#2F6E96] px-4 py-2 text-[12px] font-medium text-white">Book a check-up</a>
+          <div className="flex items-center gap-4 text-[#12293A]">
+            <DemoLangSwitch enHref="/demos/dentalcraft/" arHref="/demos/dentalcraft/ar/" current="en" />
+            <a
+              href={BOOK_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="rounded-md bg-[#2F6E96] px-4 py-2 text-[12px] font-medium text-white"
+            >
+              Book a check-up
+            </a>
+          </div>
         </div>
       </header>
 
@@ -61,7 +78,14 @@ export default function DentalCraftDemo() {
                 You leave the first visit knowing exactly what is urgent and what is not.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href="#book" className="rounded-md bg-[#12293A] px-6 py-3 text-[13px] font-medium text-[#F4F8FB]">Book a check-up</a>
+                <a
+                  href={BOOK_URL}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="rounded-md bg-[#12293A] px-6 py-3 text-[13px] font-medium text-[#F4F8FB]"
+                >
+                  Book a check-up
+                </a>
                 <a href="#treatments" className="rounded-md border border-[#12293A]/20 px-6 py-3 text-[13px]">See prices</a>
               </div>
             </div>
@@ -165,9 +189,16 @@ export default function DentalCraftDemo() {
             <div>
               <h2 className="font-display text-[clamp(1.6rem,3.2vw,2.2rem)] leading-[1.06] tracking-tightest">Book a check-up.</h2>
               <p className="mt-4 max-w-sm text-[13.5px] leading-[1.8] text-[#F4F8FB]/65">
-                In a real clinic this opens the diary with the next three available slots. This is a demonstration, so
-                nothing is booked and no details are collected.
+                The button opens the live booking page of a demonstration clinic. Appointments are taken on the Joy-in clinic system, so the flow is real even though the clinic is a demo.
               </p>
+              <a
+                href={BOOK_URL}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="mt-6 inline-flex items-center gap-2 rounded-md bg-[#2F6E96] px-6 py-3 text-[13px] font-medium text-white"
+              >
+                Book a check-up
+              </a>
             </div>
             <div className="rounded-xl border border-[#F4F8FB]/15 p-6">
               <p className="text-[10px] uppercase tracking-[0.2em] text-[#F4F8FB]/45">Demo concept</p>
@@ -185,7 +216,7 @@ export default function DentalCraftDemo() {
 
       <footer className="border-t border-[#12293A]/10 pb-10 pt-8">
         <div className="mx-auto max-w-5xl px-5 text-[11px] text-[#12293A]/40">
-          DentalCraft is a fictional demo concept by Healthcare Digital Studio. No testimonials, no claimed clinical results.
+          DentalCraft is a fictional demo concept by Healthcare Digital Studio. No testimonials, no claimed clinical results. The booking button opens the real booking page of a demonstration clinic, and appointments are booked on the Joy-in clinic system.
         </div>
       </footer>
     </div>

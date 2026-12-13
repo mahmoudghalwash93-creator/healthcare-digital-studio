@@ -4,18 +4,31 @@ import { getContent } from "@/lib/content";
 
 export const dynamic = "force-static";
 
+/** Demo slugs that also have an Arabic page at /demos/<slug>/ar/ */
+const arabicDemos = ["physiocare", "dentalcraft"];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const content = getContent();
   const lastModified = new Date();
 
-  const demos = content.work.demos
-    .filter((demo) => demo.status === "live" && demo.href)
-    .map((demo) => ({
+  const demos: MetadataRoute.Sitemap = [];
+  for (const demo of content.work.demos) {
+    if (demo.status !== "live" || !demo.href) continue;
+    demos.push({
       url: `${siteConfig.url}${demo.href}`,
       lastModified,
-      changeFrequency: "monthly" as const,
+      changeFrequency: "monthly",
       priority: 0.6,
-    }));
+    });
+    if (arabicDemos.includes(demo.slug)) {
+      demos.push({
+        url: `${siteConfig.url}${demo.href}ar/`,
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.6,
+      });
+    }
+  }
 
   return [
     { url: siteConfig.url, lastModified, changeFrequency: "monthly", priority: 1 },

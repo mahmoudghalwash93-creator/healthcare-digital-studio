@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
+const BOOK_URL =
+  "https://joy-clinic-amber.vercel.app/patient?clinic=demo-clinic&doctor=890818be-802a-42ea-a7d1-10de18df9928";
+
 const credentials = [
   { year: "2006", item: "MBBS, Cairo University" },
   { year: "2012", item: "MRCP (UK), Royal College of Physicians" },
@@ -48,7 +51,14 @@ export default function DrAlexMorganDemo() {
             <a href="#credentials" className="hover:text-[#171614]">Credentials</a>
             <a href="#writing" className="hover:text-[#171614]">Writing</a>
           </nav>
-          <a href="#consult" className="border-b border-[#171614] pb-0.5 text-[12px]">Request a consultation</a>
+          <a
+            href={BOOK_URL}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="border-b border-[#171614] pb-0.5 text-[12px]"
+          >
+            Request a consultation
+          </a>
         </div>
       </header>
 
@@ -67,7 +77,14 @@ export default function DrAlexMorganDemo() {
                 cholesterol and the quiet problems that do not fit a single specialty.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-5">
-                <a href="#consult" className="bg-[#171614] px-6 py-3 text-[12.5px] font-medium text-[#F2F0EA]">Request a consultation</a>
+                <a
+                  href={BOOK_URL}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="bg-[#171614] px-6 py-3 text-[12.5px] font-medium text-[#F2F0EA]"
+                >
+                  Request a consultation
+                </a>
                 <a href="#writing" className="text-[12.5px] text-[#171614]/60 underline decoration-[#171614]/20 underline-offset-4">
                   Read the writing
                 </a>
@@ -146,9 +163,16 @@ export default function DrAlexMorganDemo() {
                 Request a consultation.
               </h2>
               <p className="mt-4 max-w-sm text-[13.5px] leading-[1.8] text-[#F2F0EA]/65">
-                In a real practice this opens the diary and a short intake form. This is a demonstration concept, so
-                nothing is requested or collected.
+                The button opens the live booking page of a demonstration clinic. Appointments are taken on the Joy-in clinic system, so the flow is real even though the clinic is a demo.
               </p>
+              <a
+                href={BOOK_URL}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="mt-6 inline-flex items-center gap-2 bg-[#F2F0EA] px-6 py-3 text-[12.5px] font-medium text-[#171614]"
+              >
+                Request a consultation
+              </a>
             </div>
             <div className="border border-[#F2F0EA]/15 p-6">
               <p className="text-[10px] uppercase tracking-[0.22em] text-[#F2F0EA]/40">Demo concept</p>
@@ -166,7 +190,7 @@ export default function DrAlexMorganDemo() {
 
       <footer className="bg-[#171614] pb-10 text-[#F2F0EA]/40">
         <div className="mx-auto max-w-4xl px-5 text-[11px]">
-          Dr. Alex Morgan is a fictional demo concept by Healthcare Digital Studio. No real doctor, patient or result is represented.
+          Dr. Alex Morgan is a fictional demo concept by Healthcare Digital Studio. No real doctor, patient or result is represented. The booking button opens the real booking page of a demonstration clinic, and appointments are booked on the Joy-in clinic system.
         </div>
       </footer>
     </div>

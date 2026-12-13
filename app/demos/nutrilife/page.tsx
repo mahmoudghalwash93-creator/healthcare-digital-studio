@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
+const BOOK_URL =
+  "https://joy-clinic-amber.vercel.app/patient?clinic=demo-clinic&doctor=890818be-802a-42ea-a7d1-10de18df9928";
+
 const programmes = [
   {
     name: "Reset",
@@ -53,7 +56,14 @@ export default function NutriLifeDemo() {
             <a href="#day" className="hover:text-[#432B18]">A sample day</a>
             <a href="#start" className="hover:text-[#432B18]">Start</a>
           </nav>
-          <a href="#start" className="rounded-full border border-[#432B18]/25 px-4 py-2 text-[12px]">Book a call</a>
+          <a
+            href={BOOK_URL}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="rounded-full border border-[#432B18]/25 px-4 py-2 text-[12px]"
+          >
+            Book a call
+          </a>
         </div>
       </header>
 
@@ -70,7 +80,14 @@ export default function NutriLifeDemo() {
             adjusted week by week until it holds on a bad Tuesday.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
-            <a href="#start" className="rounded-full bg-[#C0703A] px-6 py-3 text-[13px] font-medium text-[#FDF6EC]">Book a free call</a>
+            <a
+              href={BOOK_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="rounded-full bg-[#C0703A] px-6 py-3 text-[13px] font-medium text-[#FDF6EC]"
+            >
+              Book a free call
+            </a>
             <a href="#programmes" className="rounded-full border border-[#432B18]/20 px-6 py-3 text-[13px]">See programmes</a>
           </div>
         </section>
@@ -161,9 +178,16 @@ export default function NutriLifeDemo() {
             <div>
               <h2 className="font-display text-[clamp(1.7rem,3.6vw,2.4rem)] leading-[1.05] tracking-tightest">Start with a free call.</h2>
               <p className="mt-4 max-w-md text-[14px] leading-relaxed text-[#432B18]/65">
-                In a real practice this would open the booking calendar. This is a demonstration concept, so nothing is
-                booked and no details are collected.
+                The button opens the live booking page of a demonstration clinic. Appointments are taken on the Joy-in clinic system, so the flow is real even though the clinic is a demo.
               </p>
+              <a
+                href={BOOK_URL}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#C0703A] px-6 py-3 text-[13px] font-medium text-[#FDF6EC]"
+              >
+                Book a free call
+              </a>
             </div>
             <div className="rounded-2xl border border-[#432B18]/15 bg-[#FDF6EC] p-6">
               <p className="text-[10px] uppercase tracking-[0.2em] text-[#C0703A]">Demo concept</p>
@@ -181,7 +205,7 @@ export default function NutriLifeDemo() {
 
       <footer className="bg-[#432B18] pb-10 pt-8 text-[#FDF6EC]/50">
         <div className="mx-auto max-w-4xl px-5 text-[11.5px]">
-          NutriLife is a fictional demo concept by Healthcare Digital Studio. No testimonials, no before-and-after claims.
+          NutriLife is a fictional demo concept by Healthcare Digital Studio. No testimonials, no before-and-after claims. The booking button opens the real booking page of a demonstration clinic, and appointments are booked on the Joy-in clinic system.
         </div>
       </footer>
     </div>

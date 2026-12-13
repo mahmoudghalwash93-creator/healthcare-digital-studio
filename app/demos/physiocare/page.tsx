@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import { DemoLangSwitch } from "@/components/demo-lang-switch";
 
 export const metadata: Metadata = {
   title: "PhysioCare — physiotherapy clinic concept",
   description:
     "A fictional physiotherapy clinic website concept by Healthcare Digital Studio: treatment pathways, an assessment-led booking flow and a calm, movement-first design.",
-  alternates: { canonical: "/demos/physiocare/" },
+  alternates: {
+    canonical: "/demos/physiocare/",
+    languages: { en: "/demos/physiocare/", ar: "/demos/physiocare/ar/" },
+  },
   robots: { index: false, follow: true },
 };
 
@@ -67,14 +71,17 @@ export default function PhysioCareDemo() {
             <a href="#approach" className="hover:text-[#1F3529]">Approach</a>
             <a href="#team" className="hover:text-[#1F3529]">Team</a>
           </nav>
-          <a
-            href={BOOK_URL}
-            target="_blank"
-            rel="noreferrer noopener"
-            className="rounded-full bg-[#1F3529] px-4 py-2 text-[12px] text-[#F3F1EA]"
-          >
-            Book an assessment
-          </a>
+          <div className="flex items-center gap-4 text-[#1F3529]">
+            <DemoLangSwitch enHref="/demos/physiocare/" arHref="/demos/physiocare/ar/" current="en" />
+            <a
+              href={BOOK_URL}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="rounded-full bg-[#1F3529] px-4 py-2 text-[12px] text-[#F3F1EA]"
+            >
+              Book an assessment
+            </a>
+          </div>
         </div>
       </header>
 
