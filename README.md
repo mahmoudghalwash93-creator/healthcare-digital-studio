@@ -168,6 +168,34 @@ lib/
   content/index.ts      locale registry and RTL helpers
 ```
 
+
+## Demo sites (EN + AR)
+
+Each demo lives at `/demos/<slug>/` with an Arabic version at `/demos/<slug>/ar/`:
+
+| Demo | English | Arabic |
+| --- | --- | --- |
+| PhysioCare | `/demos/physiocare/` | `/demos/physiocare/ar/` |
+| NutriLife | `/demos/nutrilife/` | `/demos/nutrilife/ar/` |
+| DermaGlow | `/demos/dermaglow/` | `/demos/dermaglow/ar/` |
+| DentalCraft | `/demos/dentalcraft/` | `/demos/dentalcraft/ar/` |
+| Dr. Alex Morgan | `/demos/dr-alex-morgan/` | `/demos/dr-alex-morgan/ar/` |
+
+- **Booking.** Every booking button in every demo opens the live Joy-in demo booking page in a new tab
+  (`BOOK_URL` at the top of each demo file). Booking runs on the Joy-in clinic system, so the flow is
+  real even though the clinic is a demonstration.
+- **Language switcher.** `components/demo-lang-switch.tsx` links the two versions and remembers the
+  visitor's choice in `localStorage` (`hds-demo-lang`). It does not auto-redirect: someone opening a
+  shared English link stays in English.
+- **Arabic typography.** Each Arabic page loads its own pair of Arabic webfonts (Amiri, El Messiri,
+  Noto Kufi Arabic, Noto Naskh Arabic for headings, IBM Plex Sans Arabic for text). Arabic text avoids
+  letter-spacing and uses looser line-height; the page sets `dir="rtl"` and `lang="ar"` on the wrapper
+  and on `<html>` at runtime.
+- **SEO.** Each pair carries reciprocal `hreflang` alternates, an Arabic title/description and
+  `og:locale ar_EG`. Both URLs are listed in `app/sitemap.ts` (`arabicDemos`).
+- **Honesty.** Every demo says it is a fictional concept at the top, in the closing section and in the
+  footer. No testimonials, ratings or result claims anywhere.
+
 ## Notes and honest limits
 
 - The five portfolio projects (PhysioCare, NutriLife, DermaGlow, DentalCraft, Dr. Alex Morgan) are
