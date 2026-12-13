@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
+const BOOK_URL =
+  "https://joy-clinic-amber.vercel.app/patient?clinic=demo-clinic&doctor=890818be-802a-42ea-a7d1-10de18df9928";
+
 const treatments = [
   {
     name: "Back & neck pain",
@@ -64,7 +67,14 @@ export default function PhysioCareDemo() {
             <a href="#approach" className="hover:text-[#1F3529]">Approach</a>
             <a href="#team" className="hover:text-[#1F3529]">Team</a>
           </nav>
-          <a href="#book" className="rounded-full bg-[#1F3529] px-4 py-2 text-[12px] text-[#F3F1EA]">Book an assessment</a>
+          <a
+            href={BOOK_URL}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="rounded-full bg-[#1F3529] px-4 py-2 text-[12px] text-[#F3F1EA]"
+          >
+            Book an assessment
+          </a>
         </div>
       </header>
 
@@ -83,7 +93,14 @@ export default function PhysioCareDemo() {
                 the run, the shift, the stairs, the sleep.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href="#book" className="rounded-full bg-[#5C8A6A] px-6 py-3 text-[13px] font-medium text-[#F3F1EA]">Book an assessment</a>
+                <a
+                  href={BOOK_URL}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="rounded-full bg-[#5C8A6A] px-6 py-3 text-[13px] font-medium text-[#F3F1EA]"
+                >
+                  Book an assessment
+                </a>
                 <a href="#treatments" className="rounded-full border border-[#1F3529]/20 px-6 py-3 text-[13px]">See treatments</a>
               </div>
               <dl className="mt-10 flex flex-wrap gap-x-10 gap-y-4 text-[12px] text-[#1F3529]/60">
@@ -189,9 +206,20 @@ export default function PhysioCareDemo() {
               <div>
                 <h2 className="font-display text-[clamp(1.7rem,3.4vw,2.4rem)] leading-[1.05] tracking-tightest">Book an assessment.</h2>
                 <p className="mt-4 max-w-md text-[14px] leading-relaxed text-[#F3F1EA]/65">
-                  In a real clinic this is where the booking calendar would open. This concept is a demonstration,
-                  so no appointment is taken and no details are collected.
+                  The button opens the live booking page of a demonstration clinic. Appointments are taken on the
+                  Joy-in clinic system, so the flow is real even though the clinic is a demo.
                 </p>
+                <a
+                  href={BOOK_URL}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#5C8A6A] px-6 py-3 text-[13px] font-medium text-[#F3F1EA]"
+                >
+                  Book an assessment
+                  <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4" />
+                  </svg>
+                </a>
               </div>
               <div className="rounded-2xl border border-[#F3F1EA]/15 p-6">
                 <p className="text-[11px] uppercase tracking-[0.2em] text-[#F3F1EA]/45">Demo concept</p>
@@ -210,7 +238,9 @@ export default function PhysioCareDemo() {
 
       <footer className="bg-[#1F3529] pb-10 text-[#F3F1EA]/50">
         <div className="mx-auto max-w-5xl px-5 text-[11.5px]">
-          PhysioCare is a fictional demo concept by Healthcare Digital Studio. No real clinic, no testimonials, no claimed results.
+          PhysioCare is a fictional demo concept by Healthcare Digital Studio. No real clinic, no testimonials, no
+          claimed results. The booking button opens the real booking page of a demonstration clinic, and appointments
+          are booked on the Joy-in clinic system.
         </div>
       </footer>
     </div>
