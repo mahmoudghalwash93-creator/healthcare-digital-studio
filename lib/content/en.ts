@@ -81,7 +81,7 @@ export const en = {
     eyebrow: "Selected work",
     title: "Five demo concepts, five different design languages.",
     lead: "Each concept below is a fictional project, built to show how far a healthcare site can go. They are demonstrations, not client work: no testimonials, no invented results.",
-    note: "Demo sites are built one at a time. Concepts marked “In build” are next in the queue.",
+    note: "All five concepts are live. Each one opens its own demo site, with its own identity and layout.",
     demoCta: "View demo",
     inBuildLabel: "In build",
     demos: [
