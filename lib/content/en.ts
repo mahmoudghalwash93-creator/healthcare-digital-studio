@@ -111,8 +111,8 @@ export const en = {
         specialty: "Dermatology & aesthetics",
         blurb:
           "Quiet luxury for a skin clinic: soft gradients, generous type and a treatment index that reads like a magazine.",
-        status: "in-build" as const,
-        href: null as string | null,
+        status: "live" as const,
+        href: "/demos/dermaglow/",
         art: { variant: "luxury" as const, surface: "bg-[#F1E8F4]", ink: "#3B2947", accent: "#8B6AA6" },
       },
       {
