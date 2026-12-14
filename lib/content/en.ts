@@ -260,7 +260,17 @@ export const en = {
       body: "WhatsApp is usually fastest. Email is best for briefs and documents.",
       whatsapp: "Message on WhatsApp",
       email: "Send an email",
-      pending: "Direct contact details are being finalised. Use the form and we will reply by email.",
+      pending: "Direct contact details are being finalised.",
+      nextTitle: "What happens next",
+      nextSteps: [
+        "You write on WhatsApp or by email, whichever is easier.",
+        "We reply with the next step and what we need in order to quote.",
+        "You get a written scope and a fixed price before any work starts.",
+      ],
+    },
+    direct: {
+      title: "Pick a channel",
+      note: "Both open straight away, with no form to fill in.",
     },
   },
   footer: {
